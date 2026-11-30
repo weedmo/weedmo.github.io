@@ -18,6 +18,9 @@ concurrency:
   group: deploy-resume
   cancel-in-progress: true
 
+env:
+  TZ: Asia/Seoul
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
